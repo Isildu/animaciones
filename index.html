@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        .box{
+            width:100px;
+            height:100px;
+            background-color:blue;
+            transition: background-color 0.3s ease, width 1s ease, height 1s ease;
+        }
+        .box:hover{
+            background-color:red;
+            width:200px;
+            height: 200px;
+        }
+
+        .box2{
+            width:100px;
+            height:100px;
+            background-color:green;
+            transition: all 0.5s ease;
+        }
+        .box2:hover{
+            background-color: blueviolet;
+            transform: scale(1.5) rotate(-45deg);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+
+    <div class="box2"></div>
+
+</body>
+</html>
